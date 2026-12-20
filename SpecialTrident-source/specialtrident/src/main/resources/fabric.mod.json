@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "specialtrident",
+  "version": "${version}",
+  "name": "Special Trident",
+  "description": "Adds /specialtrident <player>: a normal-looking Riptide III trident that works outside water and rain. Only needs to be installed on the host; joining players need nothing.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.specialtrident.SpecialTridentMod"]
+  },
+  "mixins": ["specialtrident.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.specialtrident.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityMixin",
+    "TridentItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
