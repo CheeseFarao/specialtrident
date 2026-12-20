@@ -31,7 +31,7 @@ public final class SpecialTrident {
 	public static boolean isSpecial(ItemStack stack) {
 		if (stack == null || !stack.is(Items.TRIDENT)) return false;
 		CustomData data = stack.get(DataComponents.CUSTOM_DATA);
-		return data != null && data.contains(TAG);
+	return data != null && data.copyTag().contains(TAG);
 	}
 
 	public static ItemStack create(MinecraftServer server) {
